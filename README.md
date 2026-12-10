@@ -1,3 +1,1 @@
-All the programs i did when i learned c++
-
-This is amazing
+# All the programs i solved when i learned c++
